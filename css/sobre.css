@@ -1,5 +1,6 @@
-/* BANNER QUEM SOMOS */
+/* STYLE DO SOBRE.HTML */
 
+/* CAIXA BANNER SOBRE*/
 .banner-sobre {
     width: 100%;
     height: 300px;
@@ -13,6 +14,7 @@
     position: relative;
 }
 
+/* TEXTO DO BANNER SOBRE */
 .banner-sobre h1 {
     color: white;
     font-size: 45px;
@@ -20,6 +22,7 @@
     width: 60%;
 }
 
+/* IMAGEM BANNER SOBRE */
 .banner-sobre img {
     width: 380px;
     position: absolute;
@@ -27,8 +30,9 @@
     top: 0;
 }
 
-/* QUEM SOMOs */
 
+/* QUEM SOMOs */
+/* CAIXA GERAL QUEM SOMOS */
 .quem-somos {
     background-color: #f1f8fc;
     padding: 80px 13%;
@@ -39,11 +43,13 @@
     gap: 40px;
 }
 
+/* IMAGEM QUEM SOMOS */
 .quem-somos img {
     width: 45%;
     border-radius: 10px;
 }
 
+/* CAIXA TEXTO QUEM SOMOS */
 .texto-sobre {
     width: 50%;
 }
@@ -60,8 +66,9 @@
     margin-bottom: 20px;
 }
 
-/* NOSSA HISTORIA */
 
+/* NOSSA HISTORIA */
+/* CAIXA GERAL NOSSA HISTORIA */
 .nossa-historia {
     background-color: #f1f8fc;
     padding: 80px 13%;
@@ -71,11 +78,13 @@
     gap: 40px;
 }
 
+/* IMAGEM NOSSA HISTORIA */
 .nossa-historia img {
     width: 45%;
     border-radius: 10px;
 }
 
+/* CAIXA TEXTO NOSSA HISTORIA */
 .texto-historia {
     width: 50%;
 }
@@ -92,8 +101,9 @@
     margin-bottom: 20px;
 }
 
-/* NOSSO COMPROMISSO */
 
+/* NOSSO COMPROMISSO */
+/* CAIXA GERAL NOSSO COMPROMISSO */
 .nosso-compromisso {
     background-color: #f1f8fc;
     padding: 80px 13%;
@@ -103,11 +113,13 @@
     gap: 40px;
 }
 
+/* IMAGEM NOSSO COMPROMISSO */
 .nosso-compromisso img {
     width: 45%;
     border-radius: 10px;
 }
 
+/* CAIXA TEXTO NOSSO COMPROMISSO */
 .texto-compromisso {
     width: 50%;
 }
@@ -125,13 +137,14 @@
 }
 
 /* HORARIOS */
-
+/* CAIXA GERAL HORARIOS */
 .horarios {
     background-color: #eaf7fc;
     padding: 80px 13%;
     text-align: center;
 }
 
+/* CAIXA TEXTO HORARIOS */
 .texto-horarios h2 {
     color: #0751a5;
     font-size: 35px;
@@ -143,12 +156,14 @@
     margin-bottom: 40px;
 }
 
+/* QUADRO GERAL DE DIAS-HORARIOS */
 .quadro-horarios {
     display: flex;
     justify-content: center;
     gap: 25px;
 }
 
+/* CAIXA DE DIAS E HORARIOS */
 .dia-horario {
     background-color: white;
     width: 250px;
@@ -168,6 +183,7 @@
     font-weight: bold;
 }
 
+/* AVISO DE HORARIOS */
 .aviso-horarios {
     margin-top: 30px;
     color: #555;

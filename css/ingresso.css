@@ -1,5 +1,6 @@
-/* Banner */
+/* STYLE DO INGRESSO.HTML */
 
+/* CAIXA BANNER INGRESSO */
 .banner-ingresso {
     width: 100%;
     height: 450px;
@@ -12,6 +13,7 @@
     padding: 0 10%;
 }
 
+/* TEXTO DO BANNER INGRESSO */
 .texto-banner-ingresso {
     width: 45%;
 }
@@ -29,7 +31,7 @@
 }
 
 
-/* Ingressos e compra */
+/* STYLE CAIXA 1 SESSÃO DE INGRESSOS */
 
 .conteudo-ingressos {
     display: flex;
@@ -90,6 +92,7 @@
     line-height: 1.5;
 }
 
+/*STYLE CAIXA 2 SESSÃO DE COMPRAS */
 .compra-ingresso {
     width: 45%;
     text-align: center;
@@ -161,7 +164,7 @@
 }
 
 
-/* Horários */
+/* STYLE HORARIOS E INFORMAÇÕES */
 
 .horarios {
     background-color: #eaf7fc;
@@ -212,7 +215,7 @@
 }
 
 
-/* Informações */
+/* STYLE INFORMAÇÕES */
 
 .informacoes-ingresso {
     background-color: #eaf7fc;

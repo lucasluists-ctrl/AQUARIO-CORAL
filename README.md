@@ -57,4 +57,4 @@ O desenvolvimento também permitiu praticar a organização de arquivos, a cria�
 ---
 
 **Projeto acadêmico — Aquário Coral**  
-Desenvolvido por Lucas Luis e Gabriel Henrique
+Desenvolvido por Lucas Luis e Gabriel Henrique 

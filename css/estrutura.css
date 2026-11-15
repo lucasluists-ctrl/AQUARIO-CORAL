@@ -1,4 +1,6 @@
-/* Banner */
+/* STYLE DO ESTRUTURA.HTML */
+
+/* BANNER ESTRUTURA */
 
 .banner-estrutura {
     width: 100%;
@@ -16,7 +18,7 @@
 
 
 
-/* Introdução */
+/* TITULO INTRODUÇÃO EXPLORE */
 
 .introducao-explore {
     background-color: white;
@@ -37,7 +39,7 @@
 }
 
 
-/* Salas */
+/* SALAS */
 
 .sala {
     background-color: #f1f8fc;
@@ -49,7 +51,7 @@
 }
 
 
-/* Banner das salas */
+/* BANNER DAS SALAS */
 
 .banner-sala {
     width: 100%;
@@ -59,6 +61,8 @@
     margin-bottom: 50px;
     border-radius: 12px;
 }
+
+/*TEXTO DO BANNER DAS SALAS */
 
 .nome-sala {
     width: 28%;
@@ -87,7 +91,7 @@
 }
 
 
-/* Animais */
+/* SESSAO DE ANIMAIS */
 
 .animal {
     display: flex;
@@ -97,6 +101,7 @@
     margin: 55px 20px;
 }
 
+/* IMAGEM DOS ANIMAIS */
 .animal img {
     width: 45%;
     height: 280px;
@@ -104,6 +109,7 @@
     border-radius: 12px;
 }
 
+/* CAIXA DE TEXTO DOS ANIMAIS */
 .texto-animal {
     width: 50%;
 }
@@ -129,7 +135,7 @@
 }
 
 
-/* Localização */
+/* SESSAO DE LOCALIZAÇÃO */
 
 .local {
     background-color: #eaf7fc;
@@ -156,7 +162,7 @@
 }
 
 
-/* Funcionários */
+/* SESSAO DE FUNCIONÁRIOS */
 
 .funcionarios {
     background-color: white;
@@ -184,6 +190,8 @@
     flex-wrap: wrap;
     gap: 45px;
 }
+
+/* PERFIL DE CADA FUNCIONÁRIO */
 
 .perfil-funcionario {
     width: 170px;
