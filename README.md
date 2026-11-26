@@ -52,6 +52,16 @@ Aquario-Coral/
 
 Este projeto foi desenvolvido como parte das atividades da disciplina de Front-end, com a finalidade de aplicar os conhecimentos adquiridos na construção de páginas web, utilizando HTML e CSS.
 
+## 📝 Registro de evolução
+
+**O que melhorei hoje?**
+
+Organizei a documentação do projeto, atualizei o README e deixei mais claras as informações sobre o desenvolvimento em equipe.
+
+**Qual será meu próximo ajuste?**
+
+Revisar a organização dos arquivos e continuar melhorando a documentação do repositório.
+
 O desenvolvimento também permitiu praticar a organização de arquivos, a criação de layouts, a navegação entre páginas e a utilização de imagens e elementos visuais.
 
 ---
